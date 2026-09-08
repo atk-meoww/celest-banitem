@@ -1,0 +1,26 @@
+name: CelestBanItem
+version: '${project.version}'
+main: net.celest.banitem.CelestBanItem
+api-version: '1.21'
+folia-supported: true
+description: Advanced Item Ban & Security System for Paper and Folia 1.21.x
+author: atk_meow
+
+commands:
+  celestbanitem:
+    description: CelestBanItem admin commands
+    usage: /celestbanitem <add|remove|hand|list|reload|warnings|resetwarnings|testwebhook>
+    permission: celestbanitem.admin
+    aliases:
+      - cban
+      - cebanitem
+      - banitem
+      - ib
+
+permissions:
+  celestbanitem.admin:
+    description: Full access to CelestBanItem admin commands
+    default: op
+  celestbanitem.bypass:
+    description: Bypass all item ban restrictions
+    default: op

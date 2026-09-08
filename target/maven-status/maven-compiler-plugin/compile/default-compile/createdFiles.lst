@@ -1,0 +1,14 @@
+net\celest\banitem\database\DatabaseManager.class
+net\celest\banitem\webhook\WebhookEmbedBuilder.class
+net\celest\banitem\config\ConfigManager.class
+net\celest\banitem\command\CelestBanCommand.class
+net\celest\banitem\listener\LoginBanListener.class
+net\celest\banitem\webhook\DiscordWebhookSender.class
+net\celest\banitem\webhook\WebhookEmbedBuilder$FieldEntry.class
+net\celest\banitem\CelestBanItem.class
+net\celest\banitem\listener\ItemBanListener.class
+net\celest\banitem\listener\CraftBanListener.class
+net\celest\banitem\util\FoliaLib.class
+net\celest\banitem\manager\BanListManager.class
+net\celest\banitem\manager\WarningManager.class
+net\celest\banitem\util\MessageUtil.class
