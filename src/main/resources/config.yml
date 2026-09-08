@@ -14,7 +14,7 @@ reset-warnings-after-ban: true
 confiscate-on-join: true
 
 # Phuong thuc ban: "internal" hoac "command"
-ban-method: "internal"
+ban-method: "command"
 ban-command: "tempban %player% 60m [CelestBanItem] Vi pham vat pham cam"
 
 # Tich hop Discord Webhook

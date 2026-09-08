@@ -89,6 +89,7 @@ public class CraftBanListener implements Listener {
                 if (resetAfter) {
                     warningManager.resetWarnings(player.getUniqueId());
                 }
+                webhookSender.sendBan(player, result.getType(), configManager.getBanDurationMinutes());
             }
         }
     }

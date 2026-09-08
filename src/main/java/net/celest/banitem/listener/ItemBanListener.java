@@ -99,6 +99,7 @@ public class ItemBanListener implements Listener {
                 if (resetAfter) {
                     warningManager.resetWarnings(player.getUniqueId());
                 }
+                webhookSender.sendBan(player, material, configManager.getBanDurationMinutes());
             }
         }
     }
